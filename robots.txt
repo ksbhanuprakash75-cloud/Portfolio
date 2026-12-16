@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ksbhanuprakash75-cloud.github.io/Portfolio/sitemap.xml

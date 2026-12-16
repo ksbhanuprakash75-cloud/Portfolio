@@ -1,0 +1,21 @@
+#campus{padding:30px 0 36px;border-bottom:1px solid var(--line)}
+#campus .row{margin-bottom:20px;gap:10px}
+#togglePhotos{height:40px;padding:0 14px;font-size:13px;white-space:nowrap}
+#photoWindow{overflow:hidden}
+#photoStrip{display:flex;width:max-content}
+.photoGroup{display:flex;gap:16px;padding-right:16px}
+.photoCard{display:block;height:auto;padding:0;overflow:hidden;border-radius:14px;cursor:zoom-in}
+.photoCard:hover{transform:none}
+.photoCard:focus-visible{outline:3px solid var(--purple);outline-offset:-4px}
+.photoFrame{display:block;position:relative;overflow:hidden;aspect-ratio:var(--ratio);height:clamp(200px,19vw,286px)}
+.photoFrame img{display:block;width:100%;height:auto;position:absolute;left:0}
+.photoCard b{display:block;padding:14px 8px;font:500 13px Arial}
+#photoViewer{background:#101017;color:white;border:1px solid var(--line);margin:auto;border-radius:16px;padding:14px}
+#photoViewer::backdrop{background:#050509eb}
+#photoViewer .photoFrame{width:min(83vw,714px,calc(70dvh * var(--ratio)));height:auto}
+#photoViewer .row{margin-top:10px;gap:8px;font-size:14px}
+#photoViewer button{height:38px;padding:0 10px}
+@media(max-width:600px){#campus .eyebrow{letter-spacing:1px;font-size:11px}.photoFrame{height:45vw}.photoCard b{max-width:100%;font-size:12px}}
+@media(max-width:600px){.photoCard{width:calc(45vw * var(--aspect) + 2px)!important}.photoCard b{padding:8px 3px;min-height:48px}}
+#togglePhotos::before{content:"";display:inline-block;width:3px;height:10px;border-inline:3px solid var(--purple);margin-right:9px;vertical-align:middle}
+#togglePhotos.stopped::before{width:0;height:0;border:6px solid transparent;border-left:9px solid var(--purple);margin-right:3px}

@@ -1,10 +1,6 @@
 # Bhanuprakash K S · Cyber Security Student
 
-**Website**  
-[https://ksbhanuprakash75-cloud.github.io/Portfolio/](https://ksbhanuprakash75-cloud.github.io/Portfolio/)
-
-**Deployment platform**  
-GitHub Pages · Public access
+[Live portfolio](https://bhanuprakash-ks-portfolio.windyplume1024.chatgpt.site/) · [GitHub Pages URL after activation](https://ksbhanuprakash75-cloud.github.io/Portfolio/)
 
 ## Portfolio
 
